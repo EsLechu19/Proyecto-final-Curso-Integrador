@@ -1,0 +1,587 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	text-decoration: none;
+	font-family: 'Poppins', sans-serif;
+}
+
+:root {
+	--color_text-primary: #0895D4;
+	--color_text-secundary: #101E2C;
+	--color_text-tertiary: #485663;
+	--main_color_primary: #0895D4;
+	--main_color_secundary: #0895D4;
+	--background-color: #F0EEEE;
+	--lowText_font_size: 16px;
+	--max_width: 1200px;
+}
+
+/* ---------- HEADER ---------- */
+.container__header {
+	max-width: var(--max_width);
+	margin: auto;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 10px 20px;
+}
+
+.logo {
+	display: flex;
+	align-items: center;
+}
+
+.logo img {
+	width: 80px;
+	margin-right: 10px;
+}
+
+.logo p {
+	color: var(--color_text-secundary);
+	font-size: var(--lowText_font_size);
+}
+
+.menu {
+	display: flex;
+	align-items: center;
+}
+
+.menu nav ul {
+	display: flex;
+	list-style: none;
+}
+
+.menu nav ul li {
+	margin: 0 15px;
+}
+
+.menu nav ul li a {
+	color: var(--color_text-secundary);
+	font-size: var(--lowText_font_size);
+	transition: color 0.3s;
+}
+
+.menu nav ul li a:hover {
+	color: var(--color_text-primary);
+}
+
+.btn__quote {
+	padding: 8px 40px;
+	border: 2px solid var(--main_color_primary);
+	border-radius: 8px;
+	font-weight: 500;
+	margin-left: 20px;
+	transition: all 300ms;
+}
+
+.btn__quote:hover {
+	color: white;
+	background: var(--main_color_primary);
+}
+
+.SocialMedia a img {
+	width: 20px;
+	margin: 0 4px;
+}
+
+/* ---------- FORMULARIO ---------- */
+h1 {
+	padding-top: 20px;
+	text-align: center;
+	font-size: 22px;
+	color: var(--color_text-secundary);
+}
+
+h2 {
+	text-align: center;
+	font-weight: 600;
+	font-size: 20px;
+	color: var(--color_text-secundary);
+	margin: 25px 0 15px;
+}
+
+form {
+	margin: 30px auto;
+	background-color: var(--background-color);
+	width: 700px;
+	padding: 30px 40px;
+	border-radius: 10px;
+	box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.1);
+	display: flex;
+	flex-direction: column;
+	align-items: stretch; 
+}
+/* Filas de inputs */
+.input-row {
+	display: flex;
+	gap: 20px;
+	width: 100%;
+}
+
+.input-row input,
+.input-row select {
+	flex: 1;
+	width: 100%;
+}
+
+/* Inputs y selects */
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select {
+	width: 100%;
+	margin: 10px 0;
+	font-size: 16px;
+	padding: 12px 14px;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	color: var(--color_text-tertiary);
+	outline: none;
+	transition: all 0.2s ease;
+	box-sizing: border-box;
+}
+
+input:focus,
+select:focus {
+	border-color: var(--main_color_primary);
+	box-shadow: 0 0 5px rgba(8, 149, 212, 0.4);
+}
+
+/* Placeholder */
+::placeholder {
+	color: #999;
+}
+
+/* ---------- BOTÓN REGISTRAR ---------- */
+button[type="submit"] {
+	width: 100%;
+	background-color: var(--main_color_primary);
+	color: white;
+	padding: 14px;
+	border: none;
+	border-radius: 8px;
+	font-size: 18px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	margin-top: 25px;
+}
+
+button[type="submit"]:hover {
+	background-color: white;
+	color: var(--main_color_primary);
+	border: 2px solid var(--main_color_primary);
+}
+
+/* ---------- FOOTER ---------- */
+/* FOOTER MEJORADO */
+.footer {
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: white;
+    padding: 3rem 0 1rem 0;
+    margin-top: 4rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 0 2rem;
+}
+
+.footer-section {
+    padding: 1rem;
+}
+
+.footer-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: #fff;
+    position: relative;
+}
+
+.footer-title::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 50px;
+    height: 3px;
+    background: #4CAF50;
+    border-radius: 2px;
+}
+
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.contact-item:hover {
+    transform: translateX(5px);
+}
+
+.contact-icon {
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4CAF50;
+}
+
+.footer-about p {
+    line-height: 1.6;
+    font-size: 0.95rem;
+    color: #e0e0e0;
+}
+
+.footer-social {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.social-link:hover {
+    background: #4CAF50;
+    transform: translateY(-3px);
+}
+
+.social-icon {
+    width: 20px;
+    height: 20px;
+    filter: brightness(0) invert(1);
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 2rem auto 0 auto;
+    padding: 1.5rem 2rem 0 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.footer-copyright {
+    font-size: 0.9rem;
+    color: #b0b0b0;
+}
+
+.footer-developer {
+    font-size: 0.85rem;
+    color: #b0b0b0;
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 1rem;
+}
+
+.footer-logo img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.footer-logo-text {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 768px) {
+	form {
+		width: 90%;
+		padding: 20px;
+	}
+
+	.input-row {
+		flex-direction: column;
+	}
+}
+/* Responsive */
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+/* Tablets */
+@media (max-width: 1024px) {
+    .container__header {
+        padding: 10px 15px;
+    }
+    
+    form {
+        width: 85%;
+        padding: 25px 30px;
+    }
+    
+    .logo p {
+        font-size: 14px;
+    }
+    
+    .menu nav ul li {
+        margin: 0 12px;
+    }
+    
+    .btn__quote {
+        padding: 8px 30px;
+        margin-left: 15px;
+    }
+}
+
+/* Tablets pequeñas */
+@media (max-width: 768px) {
+    .container__header {
+        flex-direction: column;
+        padding: 15px 20px;
+        gap: 15px;
+    }
+    
+    .logo {
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .logo img {
+        width: 70px;
+        margin-right: 8px;
+    }
+    
+    .menu {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+    }
+    
+    .menu nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    
+    .menu nav ul li {
+        margin: 5px 10px;
+    }
+    
+    .btn__quote {
+        margin-left: 0;
+        width: 200px;
+        text-align: center;
+        justify-content: center;
+    }
+    
+    form {
+        width: 90%;
+        padding: 20px 25px;
+        margin: 20px auto;
+    }
+    
+    h1 {
+        font-size: 20px;
+        padding-top: 10px;
+    }
+    
+    h2 {
+        font-size: 18px;
+        margin: 20px 0 12px;
+    }
+    
+    .input-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    input[type="text"],
+    input[type="email"],
+    input[type="date"],
+    select {
+        margin: 8px 0;
+        padding: 11px 12px;
+        font-size: 15px;
+    }
+    
+    button[type="submit"] {
+        padding: 12px;
+        font-size: 16px;
+        margin-top: 20px;
+    }
+}
+
+/* Móviles */
+@media (max-width: 480px) {
+    .container__header {
+        padding: 10px 15px;
+    }
+    
+    .logo {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .logo img {
+        width: 60px;
+        margin-right: 0;
+    }
+    
+    .logo p {
+        font-size: 13px;
+    }
+    
+    .menu nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+    }
+    
+    .menu nav ul li {
+        margin: 3px 0;
+    }
+    
+    .menu nav ul li a {
+        font-size: 14px;
+    }
+    
+    .SocialMedia {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+    }
+    
+    form {
+        width: 95%;
+        padding: 15px 20px;
+        margin: 15px auto;
+    }
+    
+    h1 {
+        font-size: 18px;
+        padding: 15px 10px 0;
+    }
+    
+    h2 {
+        font-size: 16px;
+        margin: 15px 0 10px;
+    }
+    
+    input[type="text"],
+    input[type="email"],
+    input[type="date"],
+    select {
+        margin: 6px 0;
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+    
+    button[type="submit"] {
+        padding: 11px;
+        font-size: 15px;
+        margin-top: 15px;
+    }
+    
+    footer {
+        padding: 15px 10px;
+        font-size: 14px;
+    }
+    
+    footer p {
+        margin: 5px 0;
+    }
+}
+
+/* Móviles muy pequeños */
+@media (max-width: 360px) {
+    .container__header {
+        padding: 8px 10px;
+    }
+    
+    form {
+        width: 98%;
+        padding: 12px 15px;
+    }
+    
+    h1 {
+        font-size: 16px;
+    }
+    
+    h2 {
+        font-size: 15px;
+    }
+    
+    input[type="text"],
+    input[type="email"],
+    input[type="date"],
+    select {
+        padding: 9px 10px;
+        font-size: 13px;
+    }
+    
+    button[type="submit"] {
+        padding: 10px;
+        font-size: 14px;
+    }
+    
+    .btn__quote {
+        padding: 7px 20px;
+        font-size: 14px;
+    }
+}
+
+/* Ajustes específicos para el formulario en dispositivos pequeños */
+@media (max-width: 768px) {
+    /* Mejorar la legibilidad de los selects en móviles */
+    select {
+        font-size: 16px; /* Previene el zoom en iOS */
+    }
+    
+    /* Asegurar que los inputs de fecha se vean bien */
+    input[type="date"] {
+        min-height: 44px; /* Tamaño mínimo para touch */
+    }
+    
+    /* Mejorar el espaciado en filas de inputs */
+    .input-row input,
+    .input-row select {
+        margin: 5px 0;
+    }
+}
+
+/* Para pantallas muy grandes */
+@media (min-width: 1400px) {
+    .container__header {
+        max-width: 1300px;
+    }
+    
+    form {
+        max-width: 800px;
+    }
+}

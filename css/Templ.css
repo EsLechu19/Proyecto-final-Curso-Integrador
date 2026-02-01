@@ -1,0 +1,36 @@
+body {
+    background-color: #ffffff;
+    padding: 30px;
+}
+
+.btn.logout-btn {
+    background-color: #e74c3c; 
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn.logout-btn:hover {
+    background-color: #c0392b;
+}
+
+
+.button-acceder {
+    background-color: #27ae60;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    text-decoration: none;
+}
+
+.button-acceder:hover {
+    background-color: #1e8449;
+}

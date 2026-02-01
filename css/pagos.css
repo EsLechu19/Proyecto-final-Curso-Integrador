@@ -1,0 +1,399 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    padding: 30px;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f4f6f9;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+:root {
+    --color_text-primary: #0895D4;
+    --color_text-secundary: #101E2C;
+    --color_text-tertiary: #485663;
+    --main_color_primary: #0895D4;
+    --main_color_secundary: #0895D4;
+    --background-color: #F0EEEE;
+    --color-verde: #008f39;
+    --lowText_font_size: 16px;
+    --text_size_title: 40px;
+    --text_title_card: 24px;
+    --text_title_cardv2: 20px;
+    --text_paragraph: 16px;
+    --box_shadow-primary: 0px 6px 50px -20px rgba(0, 0, 0.2);
+    --max_width: 1200px;
+}
+
+/* Encabezados */
+h1 {
+    text-align: center;
+    font-size: var(--text_size_title);
+    color: var(--color_text-primary);
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+h2 {
+    margin: 20px 0;
+    text-align: center;
+    font-size: var(--text_title_card);
+    color: var(--color_text-tertiary);
+}
+
+.text_alumno {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+/* Tabla */
+table.tabla {
+    width: 100%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--box_shadow-primary);
+}
+
+thead {
+    background: var(--main_color_primary);
+    color: #fff;
+}
+
+thead th {
+    padding: 14px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+tbody td {
+    padding: 12px;
+    text-align: center;
+    font-size: var(--text_paragraph);
+    color: var(--color_text-tertiary);
+}
+
+tbody tr {
+    border-bottom: 1px solid #ddd;
+    transition: background 0.2s ease;
+}
+
+tbody tr:hover {
+    background: #f9f9f9;
+}
+
+tbody td[colspan="5"] {
+    font-style: italic;
+    color: #999;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Botones */
+a {
+    text-decoration: none;
+    color: #fff;
+    background: var(--main_color_primary);
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+a:hover {
+    background: #0679ad;
+}
+
+a.logout-btn {
+    display: block;
+    width: 100%;
+    margin: 0;
+    background: #e74c3c;
+    font-weight: 600;
+    text-align: center;
+    padding: 10px 14px;
+}
+
+a.logout-btn:hover {
+    background: #c0392b;
+}
+
+table {
+    margin: 20px 0;
+    border-collapse: collapse;
+    width: auto;
+}
+
+th,
+td {
+    border: 1px solid #333;
+    padding: 10px;
+}
+
+th {
+    background: var(--main_color_primary);
+    color: var(--background-color);
+}
+
+.botones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn {
+    width: 160px;
+    height: 45px;
+    text-align: center;
+    font-size: 15px;
+    margin: 12px;
+}
+
+.tabla-contenedor {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.form-pagar {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 12px;
+    padding-right: 20px;
+}
+
+.button-acceder {
+    background-color: transparent;
+    border: none;
+    color: #000;
+}
+
+.button-acceder:hover {
+    color: #fff;
+}
+
+.btn-pagar {
+    width: 210px;
+    height: 50px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #88f9a2;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+.btn-pagar:hover {
+    background-color: var(--color-verde);
+}
+
+.logout {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0;
+    width: 210px;
+}
+
+/* === CSS AÑADIDO PARA EL LAYOUT DE 2 COLUMNAS === */
+
+
+.main-layout {
+    display: grid;
+    grid-template-columns: 2.8fr 1fr;
+    align-items: start;
+    margin-top: 20px;
+    gap: 25px;
+}
+
+.content-left {
+    width: auto;
+}
+
+.content-left .tabla,
+.content-left talbe {
+    width: 100%;
+    margin: 8px 0 24px 0;
+}
+
+.content-left h2,
+.content-left p {
+    text-align: left;
+}
+
+.content-left p {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: var(--color_text-tertiary);
+}
+
+.content-right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: var(--box_shadow-primary);
+    min-width: 220px;
+    width: auto;
+}
+
+
+.btn-comprobante {
+    display: inline-block;
+    background-color: var(--color-verde);
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 10px;
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+    transition: background 0.3s ease-in-out;
+}
+
+.btn-comprobante:hover {
+    background-color: rgba(0, 91, 18, 0.8);
+}
+
+
+
+
+
+
+
+
+
+
+/* Tarjeta de alumno */
+.alumno-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e6e6e6;
+    transition: all .2s ease-in-out;
+}
+
+.alumno-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.alumno-card h2 {
+    font-size: 22px;
+    margin-bottom: 5px;
+    color: #222;
+}
+
+.alumno-card p {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* botón comprobante */
+.btn-comprobante {
+    background: #3498db;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    margin-bottom: 18px;
+    transition: .2s;
+}
+
+.btn-comprobante:hover {
+    background: #2b80b8;
+}
+
+/* Tablas */
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background: white;
+}
+
+.tabla th {
+    background: #007bff;
+    color: white;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.tabla td {
+    padding: 9px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    background: #fafafa;
+}
+
+/* Botón pagar */
+.btn-pagar {
+    width: 100%;
+    background: #27ae60;
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    font-size: 17px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.btn-pagar:hover {
+    background: #1f8a4d;
+}
+
+/* Logout */
+.logout-btn {
+    display: block;
+    margin-top: 18px;
+    width: 100%;
+    text-align: center;
+    background: #e74c3c;
+    padding: 12px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: .2s;
+}
+
+.logout-btn:hover {
+    background: #c0392b;
+}
